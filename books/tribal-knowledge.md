@@ -147,3 +147,5 @@ Ask the machine for what you want, not for what you believe it can do. It will d
 Read what the tireless hand has written before you praise it. It did not read it either.
 
 The machine made the typing cheap. It did not make the deciding cheap, and the deciding was never the part we were good at.
+
+When they could not say what it did, they sprinkled pixie dust on it, and asked the believers to clap.
